@@ -1,0 +1,6 @@
+{
+  "name": "Campus Mesh",
+  "description": "Offline peer-to-peer multi-hop mesh messaging application for campuses using Bluetooth Low Energy and Wi-Fi Direct with end-to-end encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
